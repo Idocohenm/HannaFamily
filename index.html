@@ -866,7 +866,7 @@ var tpaths=''
   +'<text class="eq halo" x="2390" y="509" text-anchor="middle">?</text>'
   +telbow([[2390,500],[2390,625],[2974,625],[2974,675]],'teal')
   +tline(2828,675,3120,675,'teal')+tline(2828,675,2828,696,'teal')+tline(3120,675,3120,696,'teal')
-  +tcouple('pesze','moshe')
+  + '<g id="pesze-couple">'+tcouple('pesze','moshe')+'</g>'
   +telbow([[2536,804],[2536,825],[1806,825],[1806,1006]],'dash')
   +telbow([[2536,825],[3120,825],[3120,1006]],'dash')
   +tline(2098,959,2098,1006)
@@ -966,6 +966,7 @@ document.getElementById('wide-tree').addEventListener('click',function(e){
   btn.dataset.open=show?'1':'0';
   document.querySelectorAll('[data-grp="'+grp+'"]').forEach(function(el){el.style.display=show?'':'none';});
   btn.querySelector('text').textContent=show?'−':'+';
+  if(grp==='golde-fam'){document.querySelectorAll('[data-person="pesze"]').forEach(function(el){el.style.display=show?'none':'';});var pc=document.getElementById('pesze-couple');if(pc)pc.style.display=show?'none':'';}
 },true);
 
 document.getElementById('wide-tree').addEventListener('keydown',function(e){
