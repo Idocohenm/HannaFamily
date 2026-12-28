@@ -797,6 +797,12 @@ var TNODES=[
  {k:'rifke',id:'rifke',x:2828,y:500,rel:'אחות של פרל',nm:'ריפקה רינג',dt:'נ. 1.10.1881'},
  {k:'chemje',id:'chemje',x:3120,y:500,rel:'אח/אחות של פרל',nm:'חמיה רינג',dt:'נ. 1885',cls:'unknown'},
  {k:'trane',id:'trane',x:3412,y:500,rel:'אחות של פרל',nm:'טראנה רינג',dt:'נ. 1885',cls:'unknown'},
+ 
+ {k:'wigdor',id:'wigdor',x:200,y:750,rel:'בן של גולדה',nm:'ויגדור גולדפינגר',dt:'נ. 1.7.1907 · Jelna'},
+ {k:'jakob-g',id:'jakob-g',x:200,y:1060,rel:'בן של גולדה',nm:'יעקב גולדפינגר',dt:'נ. 1909 · סלוביקובה'},
+ {k:'ml-golde',id:'ml-golde',x:1076,y:1060,rel:'בן של גולדה',nm:'מרקוס לייב שגרין',dt:'10.4.1917–3.11.1940'},
+ {k:'ml-josef',id:'ml-josef',x:200,y:1360,rel:'בן של יוזף ודבורה',nm:'מרקוס לייב שגרין',dt:'נ. 12.6.1913 · Sienna'},
+ {k:'gitel-f',id:'gitel-f',x:492,y:1360,rel:'בת של יוזף ודבורה',nm:'גיטל פרוידה שגרין',dt:'נ. 15.6.1917 · Sienna'},
  {k:'moshe',id:'moshe-leiser',x:492,y:750,rel:'אח גדול של מרקוס',nm:'משה לייזר שגרין',dt:'1902–1978 · נובי סונץ'},
  {k:'sib-1905',id:'sib-1905',x:784,y:750,rel:'אח/אחות של מרקוס',nm:'ילד/ה ללא שם',dt:'1905 · נרצח/ה בשואה'},
  {k:'reisel',id:'reisel',x:1076,y:750,rel:'אחות של מרקוס',nm:'רייזל רינג',dt:'נ. 19.5.1908 · גורלה לא ידוע'},
@@ -847,6 +853,11 @@ var tpaths=''
   +tchildren(2536,250,425,['perl','sora','nuchim','rifke','chemje','trane'])
   +telbow([[3120,250],[3120,330],[3590,330],[3590,955],[3120,955],[3120,1006]],'dash')
   +tcouple('josef','debora')
+  +telbow([[492,554],[492,625],[200,625],[200,696]],'teal')
+  +telbow([[492,554],[492,985],[200,985],[200,1006]],'teal')
+  +telbow([[492,554],[492,985],[1076,985],[1076,1006]],'teal')
+  +telbow([[930,500],[930,1285],[200,1285],[200,1306]],'teal')
+  +telbow([[930,1285],[492,1285],[492,1306]],'teal')
   +tcouple('meilech','perl')
   +tchildren(1514,500,675,['moshe','sib-1905','reisel','gitla','feiga','chane','markus'])
   +tline(2068,500,2128,500,'dash')
@@ -1163,7 +1174,7 @@ var PERSON_DOCS={
   'salomon':yvDocs('salomon-hertst','סלומון הרטסט').concat([DOC_LEA_BIRTH,DOC_GITEL_BIRTH]),
   'nuchim':[DOC_NUCHIM_BIRTH,DOC_RING_SIBLINGS],
   'jacob':[DOC_JAKOB_DEATH,DOC_JACOB_BIRTH],
-  'golde':[DOC_GOLDE_BIRTH,DOC_I85,DOC_I86,DOC_I89],
+  'golde':[DOC_GOLDE_BIRTH,DOC_I85,DOC_I86,DOC_I89],'wigdor':[DOC_I85],'ml-golde':[DOC_I86,DOC_I89],'ml-josef':[DOC_I87],'gitel-f':[DOC_I88],
   'josef':[DOC_JOSEF_MARRIAGE,DOC_JOSEF_BIRTH,DOC_I87,DOC_I88],
   'debora':[DOC_JOSEF_MARRIAGE,DOC_I87,DOC_I88],
   'rifke':[DOC_RIFKE_BIRTH,DOC_RING_SIBLINGS],
