@@ -594,6 +594,7 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:v
 
 <script>
 var PEOPLE = {
+  "chaskel":{name:"חסקל גולדפינגר",rel:"בן זוג של גולדה · אבא של ויגדור, יעקב ומרקוס לייב",dates:"תאריכים לא ידועים",place:"Wielogłowy",tags:[["doc","מתועד"]],story:["בן זוג של <strong>גולדה שגרין</strong>. בשולי תעודת הלידה של מרקוס לייב (1917) הוא כתוב <strong>Chaskel Goldfinger recte Hartmann</strong>, תעשיין ב־Wielogłowy, והכיר באבהותו. ילדיו עם גולדה: ויגדור (1907), יעקב (1909), מרקוס לייב (1917–1940). רשומת נישואים עם גולדה עוד לא נמצאה."],sources:["ספר לידות נובי סונץ, עמוד 13, רשומה 52.","אינדקס JRI-Poland."]},
   "wigdor":{name:"ויגדור גולדפינגר",rel:"בן של גולדה · בן דוד של מרקוס",dates:"נ. 1.7.1907",place:"Jelna 17",tags:[["doc","מתועד"]],story:["בן של <strong>גולדה שגרין</strong> ו<strong>חסקל גולדפינגר</strong>. נולד 1 ביולי 1907 ב־Jelna בית 17, נימול 8 ביולי 1907."],sources:["ספר לידות נובי סונץ, עמוד 50, רשומה 198; אינדקס JRI-Poland."]},
   "jakob-g":{name:"יעקב גולדפינגר",rel:"בן של גולדה · בן דוד של מרקוס",dates:"נ. 1909",place:"סלוביקובה",tags:[["doc","מתועד"]],story:["בן של <strong>גולדה שגרין</strong> ו<strong>חסקל גולדפינגר</strong>, נולד 1909 בסלוביקובה לפי אינדקס JRI-Poland."],sources:["אינדקס JRI-Poland, לידות נובי סונץ."]},
   "ml-golde":{name:"מרקוס לייב שגרין",rel:"בן של גולדה · בן דוד של מרקוס",dates:"10.4.1917–3.11.1940",place:"Wielogłowy / נובי סונץ",tags:[["doc","מתועד"]],story:["בן של <strong>גולדה שגרין</strong>, אביו <strong>חסקל גולדפינגר</strong> הכיר באבהות בשולי תעודת הלידה. נולד 10 באפריל 1917 ב־Ubiad ad Wielogłowy בית 45. נפטר 3 בנובמבר 1940 בבית החולים היהודי בנובי סונץ מטיפוס הבטן, נקבר 5 בנובמבר 1940 בנובי סונץ, גיל 23."],sources:["ספר לידות נובי סונץ, עמוד 13, רשומה 52.","ספר פטירות נובי סונץ 1940, רשומה 138."]},
@@ -791,6 +792,7 @@ var TNODES=[
  {k:'maximilian',id:'maximilian',x:2974,y:250,rel:'אבא של מרים',nm:'מקסימיליאן מוסקו',dt:'תאריכים לא ידועים',cls:'unknown'},
  {k:'miriam-mother',id:'miriam-mother',x:3266,y:250,rel:'אמא של מרים',nm:'אמא של מרים',dt:'לא ידוע',cls:'unknown'},
  {k:'jacob',id:'jacob',x:200,y:500,rel:'אח של מיילך',nm:'יעקב שגרין',dt:'1878–1885'},
+ {k:'chaskel',id:'chaskel',x:200,y:350,rel:'בן זוג של גולדה',nm:'חסקל גולדפינגר',dt:'Wielogłowy'},
  {k:'golde',id:'golde',x:492,y:500,rel:'אחות של מיילך',nm:'גולדה שגרין',dt:'נ. 1880 · סלוביקובה'},
  {k:'josef',id:'josef',x:784,y:500,rel:'אח של מיילך',nm:'יוזף שגרין',dt:'נ. 13.7.1882 · נישא 1912'},
  {k:'debora',id:'debora',x:1076,y:500,rel:'אישה של יוזף',nm:'דבורה וינטר',dt:'נישאה 15.12.1912'},
@@ -858,6 +860,7 @@ var tpaths=''
   +tchildren(2536,250,425,['perl','sora','nuchim','rifke','chemje','trane'])
   +telbow([[3120,250],[3120,330],[3590,330],[3590,955],[3120,955],[3120,1006]],'dash')
   +tcouple('josef','debora')
+  +telbow([[316,350],[376,350],[376,500]],'teal')
   +telbow([[492,554],[492,625],[200,625],[200,696]],'teal')
   +telbow([[492,554],[492,985],[200,985],[200,1006]],'teal')
   +telbow([[492,554],[492,985],[1076,985],[1076,1006]],'teal')
@@ -1179,7 +1182,7 @@ var PERSON_DOCS={
   'salomon':yvDocs('salomon-hertst','סלומון הרטסט').concat([DOC_LEA_BIRTH,DOC_GITEL_BIRTH]),
   'nuchim':[DOC_NUCHIM_BIRTH,DOC_RING_SIBLINGS],
   'jacob':[DOC_JAKOB_DEATH,DOC_JACOB_BIRTH],
-  'golde':[DOC_GOLDE_BIRTH,DOC_I85,DOC_I86,DOC_I89],'wigdor':[DOC_I85],'ml-golde':[DOC_I86,DOC_I89],'ml-josef':[DOC_I87],'gitel-f':[DOC_I88],
+  'golde':[DOC_GOLDE_BIRTH,DOC_I85,DOC_I86,DOC_I89],'chaskel':[DOC_I85,DOC_I86],'wigdor':[DOC_I85],'ml-golde':[DOC_I86,DOC_I89],'ml-josef':[DOC_I87],'gitel-f':[DOC_I88],
   'josef':[DOC_JOSEF_MARRIAGE,DOC_JOSEF_BIRTH,DOC_I87,DOC_I88],
   'debora':[DOC_JOSEF_MARRIAGE,DOC_I87,DOC_I88],
   'rifke':[DOC_RIFKE_BIRTH,DOC_RING_SIBLINGS],
